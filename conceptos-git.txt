@@ -1,0 +1,8 @@
+Repositorio
+Imagina que es la carpeta principal donde guardas todo tu trabajo. No es solo una carpeta común, sino una "carpeta inteligente" que recuerda absolutamente todo lo que ha pasado dentro de ella desde el primer día que empezaste a trabajar.
+
+Commit
+Es como darle al botón de "Guardar", pero con una nota adhesiva. Cada vez que haces un avance importante, tomas una foto de cómo va todo y le pones un nombre (ej. "Aquí corregí el título") para que, si algo sale mal mañana, puedas regresar exactamente a ese momento.
+
+Push
+Es el acto de subir o sincronizar tus avances a internet. Imagina que estuviste trabajando en tu computadora personal y ahora quieres que esa carpeta inteligente se actualice en la "nube" para que tus compañeros puedan ver lo que hiciste o para tener un respaldo seguro fuera de tu equipo.
